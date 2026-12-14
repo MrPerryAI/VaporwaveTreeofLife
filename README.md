@@ -1,6 +1,6 @@
 # Vaporwave Tree of Life
 
-A class demo of vibe coding: building a small web page by describing it to an AI coding assistant, then testing and adjusting what it writes. It was built live in a high school networking class to show the process, not as a finished product.
+A teacher's demo of vibe coding for a high school networking class: a small web page built by describing it to an AI coding assistant, then testing and adjusting what it wrote. It is an example for students, not a finished product.
 
 The page is an interactive timeline of vaporwave albums. Records are arranged by release year on three branches: early vaporwave, mallsoft and future funk. Select a cover to read a short listening note and see how that album connects to the others. The Branch menu shows all branches or just one.
 
